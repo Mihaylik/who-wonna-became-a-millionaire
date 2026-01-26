@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: var(--spacing-sm);
+  height: 3.5rem;
+  width: 20rem;
+  padding-left: var(--spacing-2xl);  
+  background-size: auto 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-hero-title);
+}
+
+.default {
+  background-image: url('/variant/variant.svg');
+}
+
+.correct {
+  background-image: url('/variant/variant-correct.svg');
+}
+
+.selected {
+  background-image: url('/variant/variant-selected.svg');
+}
+
+.wrong {
+  background-image: url('/variant/variant-wrong.svg');
+}
+
+@media (min-width: 576px) {
+  .container {
+    margin-left: -1rem;
+  }
+}

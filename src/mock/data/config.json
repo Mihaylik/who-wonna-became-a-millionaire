@@ -1,0 +1,146 @@
+[
+  {
+    "id": 0,
+    "question": "Which country was formerly known as Ceylon?",
+    "variants": {
+      "A": "Myanmar",
+      "B": "Sri Lanka",
+      "C": "Malaysia", 
+      "D": "Bangladesh"
+    },
+    "correctAnswers": ["B"],
+    "prize": 500
+  },
+  {
+    "id": 1,
+    "question": "What is the SI unit of electrical resistance?",
+    "variants": {
+      "A": "Volt",
+      "B": "Ampere",
+      "C": "Ohm",
+      "D": "Watt"
+    },
+    "correctAnswers": ["C"],
+    "prize": 1000
+  },
+  {
+    "id": 2,
+    "question": "Who wrote the novel \"1984\"?",
+    "variants": {
+      "A": "Aldous Huxley",
+      "B": "Ray Bradbury",
+      "C": "George Orwell",
+      "D": "H. G. Wells"
+    },
+    "correctAnswers": ["C"],
+    "prize": 2000
+  },
+  {
+    "id": 3,
+    "question": "Which of the following are moons of Jupiter? (Two correct answers)",
+    "variants": {
+      "A": "Europa",
+      "B": "Titan",
+      "C": "Io",
+      "D": "Triton"
+    },
+    "correctAnswers": ["A", "C"],
+    "prize": 4000
+  },
+  {
+    "id": 4,
+    "question": "Which war was ended by the Treaty of Versailles in 1919?",
+    "variants": {
+      "A": "Crimean War",
+      "B": "Franco-Prussian War",
+      "C": "World War I",
+      "D": "World War II"
+    },
+    "correctAnswers": ["C"],
+    "prize": 8000
+  },
+  {
+    "id": 5,
+    "question": "What does the term \"et al.\" mean in academic citations?",
+    "variants": {
+      "A": "Edited volume",
+      "B": "And others",
+      "C": "Second edition",
+      "D": "Anonymous author"
+    },
+    "correctAnswers": ["B"],
+    "prize": 16000
+  },
+  {
+    "id": 6,
+    "question": "Which novel features the character Atticus Finch?",
+    "variants": {
+      "A": "Of Mice and Men",
+      "B": "The Catcher in the Rye",
+      "C": "To Kill a Mockingbird",
+      "D": "The Grapes of Wrath"
+    },
+    "correctAnswers": ["C"],
+    "prize": 32000
+  },
+  {
+    "id": 7,
+    "question": "Which mathematical constant is approximately equal to 2.718?",
+    "variants": {
+      "A": "π",
+      "B": "φ",
+      "C": "e",
+      "D": "√2"
+    },
+    "correctAnswers": ["C"],
+    "prize": 64000
+  },
+  {
+    "id": 8,
+    "question": "Which of these languages belong to the Germanic language family? (Two correct answers)",
+    "variants": {
+      "A": "English",
+      "B": "Spanish",
+      "C": "Dutch",
+      "D": "Romanian"
+    },
+    "correctAnswers": ["A", "C"],
+    "prize": 125000
+  },
+  {
+    "id": 9,
+    "question": "Which ancient city was buried by the eruption of Mount Vesuvius in AD 79?",
+    "variants": {
+      "A": "Troy",
+      "B": "Athens",
+      "C": "Pompeii",
+      "D": "Carthage"
+    },
+    "correctAnswers": ["C"],
+    "prize": 250000
+  },
+  {
+    "id": 10,
+    "question": "Who is the author of \"The Sound and the Fury\"?",
+    "variants": {
+      "A": "Ernest Hemingway",
+      "B": "John Steinbeck",
+      "C": "William Faulkner",
+      "D": "F. Scott Fitzgerald"
+    },
+    "correctAnswers": ["C"],
+    "prize": 500000
+  }, 
+  {
+    "id": 11,
+    "question": "Which theorem states that no non-constant polynomial can have more roots than its degree?",
+    "variants": {
+      "A": "Fundamental Theorem of Arithmetic",
+      "B": "Mean Value Theorem",
+      "C": "Fundamental Theorem of Algebra",
+      "D": "Intermediate Value Theorem"
+    },
+    "correctAnswers": ["C"],
+    "prize": 1000000
+  }
+]

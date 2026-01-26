@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.5rem;
+  width: 100%; 
+  background-size: auto 100%; 
+  background-position: center;
+  background-repeat: no-repeat; 
+  background-image: url('/step/step.svg'); 
+}
+
+.selected {
+  color: var(--color-primary);
+  background-image: url('/step/step-current.svg'); 
+}
+
+.disabled {
+  color: var(--color-info);
+}

@@ -1,0 +1,78 @@
+:root {
+  --color-primary: #ff8b37;
+  --color-primary-hover: #e87928;
+  --color-secondary: #ffac70;
+
+  --color-success: #47d867;
+  --color-error: #ec6259;
+  --color-info: #d0d0d8;
+
+  --color-dark: #1c1c21;
+  --color-background: #ffffff;
+  --color-border: #d0d0d8;
+
+  --color-text-primary: #1c1c21;
+  --color-text-secondary: #d0d0d8;
+  --color-text-inverse: #ffffff;
+
+  --color-tint-orange: #fff3eb;
+  --color-tint-green: #e6faea;
+  --color-tint-pink: #fdeeed;
+  --color-tint-gray: #f5f5f7;
+  --color-dark-gray: #88888c;
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 2.5rem;
+  --spacing-3xl: 3rem;
+  --spacing-4xl: 5rem;
+
+  --font-family-base: 'Inter', sans-serif;
+  --font-family-mono: 'Monaco', 'Courier New', monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 3.5rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --line-height-hero-title: 116%;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(43, 45, 49, 0.05);
+  --shadow-md: 0 4px 6px rgba(43, 45, 49, 0.07);
+  --shadow-lg: 0 10px 15px rgba(43, 45, 49, 0.1);
+  --shadow-xl: 0 20px 25px rgba(43, 45, 49, 0.15);
+
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-modal: 1050;
+  --z-tooltip: 1070;
+  --z-burger: 1100;
+
+  --breakpoint-mobile: 576px;
+  --breakpoint-desktop: 1024px;
+}

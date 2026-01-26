@@ -2,6 +2,8 @@
 
 A modern web application built with Next.js and managed with pnpm.
 
+[App]https://who-wonna-became-a-millionaire.vercel.app/
+
 ## Getting Started
 
 ### Prerequisites
